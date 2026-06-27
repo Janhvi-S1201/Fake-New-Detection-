@@ -1,0 +1,26 @@
+======================================================================
+FAKE NEWS DETECTION - RNN-LIKE MODEL SUMMARY
+======================================================================
+
+Timestamp: 2025-11-10 15:18:50
+
+Best Model Configuration:
+  hidden_layer_sizes: (512, 256, 128)
+  activation: relu
+  alpha: 0.005
+
+Test Set Performance:
+  accuracy: 0.9065
+  precision: 0.9053
+  recall: 0.9080
+  f1: 0.9066
+  auc: 0.9651
+
+              precision    recall  f1-score   support
+
+           0       0.90      0.89      0.90      1000
+           1       0.89      0.91      0.90      1000
+
+    accuracy                           0.90      2000
+   macro avg       0.90      0.90      0.90      2000
+weighted avg       0.90      0.90      0.90      2000
